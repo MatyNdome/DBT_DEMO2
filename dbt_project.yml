@@ -1,0 +1,13 @@
+my_project2:
+  target: dev
+  outputs:
+    dev:
+      type: mysql
+      server: localhost
+      port: 3306
+      schema: my_dbt_db
+      username: root
+      password: "Nabima15."
+      threads: 1
+
+     
